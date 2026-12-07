@@ -24,8 +24,10 @@
         <p>Our API is a set of methods based on restful ideas over HTTP.  At this time it only supports the GET verb and responses are in JSON only.</p>
         <p>The root uri for the current version is located at</p>
         <pre>@Model.ApiRootUrl</pre>
+        <p>API access is currently limited to requests originating in Australia due to abuse, we are currently working on a solution that doesnt prevent access from other locations.</p>
+        <p>The API is rate limited to 20 requests per 10 seconds. Please pace requests to stay below this limit.</p>
         <h2 id="client-requirements">Client Requirements</h2>
-        <p>The only requirement is that the client must supply a <code>User-Agent</code> header in the API request.  This can be blank if need be, but it must be present.</p>
+        <p>Clients should include a <code>User-Agent</code> header in API requests.</p>
         <h2 id="pagination">Pagination</h2>
         <p>Requests that return a list of objects will by default display @Constants.PagingPerPageDefault objects per request, you can change this to any number up to @Constants.PagingPerPageMax by using a <em>?perpage</em> query string parameter.</p>
         <p>You can also specify a page parameter to retrieve results from different pages via a <em>?page</em> query string parameter.</p>
