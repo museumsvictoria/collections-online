@@ -225,6 +225,7 @@
     <Compile Include="Website\Modules\Api\SpecimenApiModuleTests.cs" />
     <Compile Include="Website\Modules\Api\SpeciesApiModuleTests.cs" />
     <Compile Include="Website\Modules\Api\ItemApiModuleTests.cs" />
+    <Compile Include="Website\Modules\MediaReusesTests.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="..\packages\RavenDB.Database.3.5.1\tools\Raven.Studio.Html5.zip">

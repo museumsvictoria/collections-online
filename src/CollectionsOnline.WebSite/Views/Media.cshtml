@@ -90,7 +90,7 @@
             </div>
         </figcaption>
     </figure>
-    <div id="reuse">
+    <div id="reuse" data-document-id="@Model.DocumentId">
         <div class="wrapper">
             <h3>Reuse this image</h3>
             <div class="rights">
@@ -194,31 +194,6 @@
                     }
                 </div>
             </div>
-            <form role="form" class="share @((first.Licence.Open) ? null : "disabled")">
-                <fieldset>
-                    <legend>Share with us (optional)</legend>
-                    <p>Please tell us how you intend to reuse this image. This will help us to understand what’s popular and why so that we can continue to improve access to the collections.</p>
-                    <h4 class="form-response disabled"></h4>
-                    <div class="input-group">
-                        <label for="usage">What’s your intended use for this image?</label>
-                        <select name="usage" aria-required="true">
-                            <option value="not-selected">Please select an option</option>
-                            <option value="Research">Scholarly or professional research </option>
-                            <option value="School">For school, university, etc.</option>
-                            <option value="Personal">Personal or community research</option>
-                            <option value="Print">Make a print for home</option>
-                            <option value="Blog">To use in a blog or website</option>
-                            <option value="Book">Publishing in a book</option>
-                            <option value="Other">Make something else interesting</option>
-                        </select>
-                        <label for="usagemore">Could you please tell us more?</label>
-                        <textarea name="usagemore" aria-required="false"></textarea>
-                        <button type="submit">Submit</button>
-                        <input id="documentid" type="hidden" name="documentId" value="@Model.DocumentId" />
-                        <input id="mediaid" type="hidden" name="mediaId" value="@first.Irn" />
-                    </div>
-                </fieldset>
-            </form>
             <div class="conditions">
                 <h4>Conditions of use</h4>
                 <p class="statement">
